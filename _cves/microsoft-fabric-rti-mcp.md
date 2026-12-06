@@ -14,6 +14,6 @@ affected: "<= 0.5.5"
 patched: "0.6.0"
 credit: Avishai Gonen
 advisory: https://github.com/microsoft/fabric-rti-mcp/pull/194
-bounty: MSRC
+platform: MSRC
 tags: [dns-rebinding, host-header, auth-bypass, mcp]
 ---

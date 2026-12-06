@@ -116,14 +116,18 @@ layout: default
     </div>
 
     {%- comment -%}
-      Only set where a bounty was actually awarded. Nothing here is inferred -
-      an absent value renders nothing rather than a vague "eligible" claim.
+      `platform` = where it was reported (HackerOne, Bugcrowd, MSRC...).
+      `bounty` = only set where a bounty was actually paid. Nothing is inferred.
     {%- endcomment -%}
     {%- if page.bounty and page.bounty != "" %}
     <div class="notice" style="margin-top:2rem">
       <p>
         <strong>Bug bounty awarded.</strong> Reported through {{ page.bounty }}.
       </p>
+    </div>
+    {%- elsif page.platform and page.platform != "" %}
+    <div class="notice" style="margin-top:2rem">
+      <p>Reported through {{ page.platform }}.</p>
     </div>
     {%- endif %}
   </div>

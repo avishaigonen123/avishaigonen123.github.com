@@ -14,6 +14,6 @@ affected: "< 0.1.5"
 patched: "0.1.5"
 credit: Avishai Gonen
 advisory: https://hackerone.com/reports/3883702
-bounty: HackerOne
+platform: HackerOne
 tags: [dns-rebinding, host-header, mcp]
 ---

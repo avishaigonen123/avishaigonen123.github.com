@@ -13,6 +13,6 @@ year: 2026
 patched: "fixed in pull request #14127"
 credit: Avishai Gonen
 advisory: https://github.com/microsoft/semantic-kernel/pull/14127
-bounty: MSRC
+platform: MSRC
 tags: [dns-rebinding, host-header, mcp]
 ---

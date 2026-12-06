@@ -14,6 +14,6 @@ affected: "Versions current at time of report"
 patched: "Unknown (closed as duplicate)"
 credit: Avishai Gonen
 advisory: https://github.com/jfrog/mcp-jfrog
-bounty: HackerOne
+platform: HackerOne
 tags: [ssrf, mcp, duplicate]
 ---

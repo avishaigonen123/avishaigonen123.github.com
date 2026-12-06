@@ -14,6 +14,6 @@ affected: "<= 0.0.15"
 patched: "0.0.16"
 credit: Avishai Gonen
 advisory: https://github.com/Azure/mcp-kubernetes/pull/159
-bounty: MSRC
+platform: MSRC
 tags: [dns-rebinding, host-header, auth-bypass, mcp]
 ---

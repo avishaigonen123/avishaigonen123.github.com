@@ -11,6 +11,6 @@ year: 2026
 patched: "fix in pull request #163"
 credit: Avishai Gonen
 advisory: https://hackerone.com/reports/3883762
-bounty: HackerOne
+platform: HackerOne
 tags: [dns-rebinding, auth-bypass, mcp]
 ---

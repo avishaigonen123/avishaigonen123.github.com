@@ -14,6 +14,6 @@ affected: "Versions current at time of report"
 patched: "Unknown (closed as informative)"
 credit: Avishai Gonen
 advisory: https://github.com/elastic/mcp-server-elasticsearch
-bounty: HackerOne
+platform: HackerOne
 tags: [ssrf, mcp, duplicate]
 ---

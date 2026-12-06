@@ -14,6 +14,6 @@ affected: "Versions current at time of report"
 patched: "Unknown (closed as duplicate)"
 credit: Avishai Gonen
 advisory: https://github.com/grafana/mcp-grafana
-bounty: Intigriti
+platform: Intigriti
 tags: [ssrf, mcp, duplicate]
 ---

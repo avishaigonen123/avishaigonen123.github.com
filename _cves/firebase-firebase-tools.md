@@ -14,6 +14,6 @@ affected: "Versions current at time of report"
 patched: "Unknown (closed as duplicate)"
 credit: Avishai Gonen
 advisory: https://github.com/firebase/firebase-tools
-bounty: Google VRP
+platform: Google VRP
 tags: [ssrf, mcp, duplicate]
 ---

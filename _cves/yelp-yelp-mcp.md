@@ -14,6 +14,6 @@ affected: "<= 0.1.0"
 patched: "fixed by PR #6 (commit 50ed2f56), not yet released"
 credit: Avishai Gonen
 advisory: https://github.com/Yelp/yelp-mcp/pull/6
-bounty: HackerOne
+platform: HackerOne
 tags: [dns-rebinding, host-header, mcp]
 ---

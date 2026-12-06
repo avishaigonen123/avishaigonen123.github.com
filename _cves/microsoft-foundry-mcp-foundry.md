@@ -13,6 +13,6 @@ year: 2026
 patched: "fixed in pull request #71"
 credit: Avishai Gonen
 advisory: https://github.com/microsoft-foundry/mcp-foundry/pull/71
-bounty: MSRC
+platform: MSRC
 tags: [dns-rebinding, ssrf, mcp]
 ---

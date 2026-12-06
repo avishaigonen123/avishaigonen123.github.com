@@ -15,6 +15,6 @@ affected: "<= 0.4.0"
 patched: "0.5.0"
 credit: Avishai Gonen
 advisory: https://github.com/microsoft/wassette/security/advisories/GHSA-m873-hg53-85r5
-bounty: MSRC
+platform: MSRC
 tags: [dns-rebinding, host-header, mcp]
 ---

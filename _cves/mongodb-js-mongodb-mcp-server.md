@@ -14,6 +14,6 @@ affected: "Versions current at time of report"
 patched: "Unknown (closed as duplicate)"
 credit: Avishai Gonen
 advisory: https://github.com/mongodb-js/mongodb-mcp-server
-bounty: HackerOne
+platform: HackerOne
 tags: [dns-rebinding, mcp, duplicate]
 ---

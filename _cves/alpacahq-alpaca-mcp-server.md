@@ -14,6 +14,6 @@ affected: "< 2.3.2"
 patched: "2.3.2"
 credit: Avishai Gonen
 advisory: https://hackerone.com/reports/3947046
-bounty: HackerOne
+platform: HackerOne
 tags: [dns-rebinding, host-header, mcp]
 ---

@@ -14,6 +14,6 @@ affected: "<= 0.0.7"
 patched: "0.0.8"
 credit: Avishai Gonen
 advisory: https://github.com/Azure/azure-api-mcp/pull/32
-bounty: MSRC
+platform: MSRC
 tags: [dns-rebinding, auth-bypass, mcp]
 ---

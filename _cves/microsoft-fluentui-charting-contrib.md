@@ -13,6 +13,6 @@ year: 2026
 patched: "fixed in pull request #776"
 credit: Avishai Gonen
 advisory: https://github.com/microsoft/fluentui-charting-contrib/pull/776
-bounty: MSRC
+platform: MSRC
 tags: [dns-rebinding, rce, mcp]
 ---

@@ -14,6 +14,6 @@ affected: "< 2.1.5"
 patched: "2.1.5"
 credit: Avishai Gonen
 advisory: https://github.com/Azure/data-api-builder/pull/3736
-bounty: MSRC
+platform: MSRC
 tags: [dns-rebinding, host-header, database, mcp]
 ---

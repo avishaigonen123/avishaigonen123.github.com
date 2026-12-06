@@ -14,6 +14,6 @@ affected: "< 2.1.0"
 patched: "2.1.0"
 credit: Avishai Gonen
 advisory: https://github.com/brave/brave-search-mcp-server/pull/317
-bounty: HackerOne
+platform: HackerOne
 tags: [dns-rebinding, host-header, mcp]
 ---

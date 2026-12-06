@@ -14,6 +14,6 @@ affected: "< 0.0.19"
 patched: "0.0.19"
 credit: Avishai Gonen
 advisory: https://github.com/Azure/aks-mcp/pull/382
-bounty: MSRC
+platform: MSRC
 tags: [dns-rebinding, host-header, mcp]
 ---

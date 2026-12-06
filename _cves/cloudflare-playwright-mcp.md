@@ -14,6 +14,6 @@ affected: "0.0.30 (repository archived 2026-10-12)"
 patched: "None (repository archived without a fix)"
 credit: Avishai Gonen
 advisory: https://github.com/cloudflare/playwright-mcp
-bounty: HackerOne
+platform: HackerOne
 tags: [dns-rebinding, mcp]
 ---

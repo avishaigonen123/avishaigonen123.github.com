@@ -14,6 +14,6 @@ affected: "Versions current at time of report"
 patched: "Unknown (closed as duplicate)"
 credit: Avishai Gonen
 advisory: https://github.com/netlify/netlify-mcp
-bounty: HackerOne
+platform: HackerOne
 tags: [oauth, open-redirect, mcp, duplicate]
 ---
