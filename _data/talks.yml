@@ -8,6 +8,20 @@
 # A talk whose date is after the build date gets an "Upcoming" badge
 # automatically (the badge updates on the next push after the talk).
 
+- event: Black Hat Europe 2026
+  track: Arsenal
+  title: "MCP Binder"
+  date: "2026-12-10"
+  location: ExCeL London (Business Hall, Station 1)
+  desc: >-
+    With Yotam Perkal. A defender-first, MCP-aware framework that answers one
+    question: can a malicious web page reach an MCP server on a developer's
+    machine and call its tools? Scans local MCP servers, proves DNS rebinding
+    safely and verifies the fix.
+  url: /talks/blackhat-eu-2026/
+  slides: ""
+  video: ""
+
 - event: BSidesTLV 2026
   track: Bug Bounty Village
   title: "Redirected: open redirect in the real world"

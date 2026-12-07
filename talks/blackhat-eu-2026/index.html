@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP Binder - Black Hat Europe 2026 Arsenal - Avishai Gonen</title>
+<meta name="description" content="Materials from the MCP Binder Arsenal session at Black Hat Europe 2026 - a defender-first framework for testing local MCP servers against DNS rebinding. Slides, demos and code by Avishai Gonen and Yotam Perkal.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#F3F2EE;--ink:#1C2024;--muted:#6B7178;--accent:#B0760F;--card:#FCFBF9;--line:#E2DED5;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,Arial,sans-serif;line-height:1.5;}
+.wrap{max-width:860px;margin:0 auto;padding:64px 24px 96px;}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#1C8CA3;}
+h1{font-family:'Space Grotesk',sans-serif;font-size:64px;font-weight:700;letter-spacing:-2px;line-height:.95;margin:12px 0 0;}
+h1 .dot{color:var(--accent);}
+.sub{font-size:22px;color:#3A3A35;margin:16px 0 0;max-width:660px;}
+.meta{font-size:15px;color:var(--muted);margin-top:16px;}
+h2{font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;letter-spacing:-.5px;margin:56px 0 12px;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin:16px 0;}
+a{color:var(--accent);}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;font-size:16px;}
+video{width:100%;border:1px solid var(--line);border-radius:12px;background:#05070A;margin-top:10px;}
+.vtitle{font-weight:600;font-size:18px;margin:0;}
+.vdesc{color:var(--muted);font-size:15px;margin:6px 0 0;}
+code{font-family:'JetBrains Mono',monospace;font-size:.92em;}
+ul{padding-left:20px;margin:0;}
+li{margin:8px 0;}
+.pending{border-style:dashed;border-color:#C9C4B8;color:var(--muted);}
+.disc{font-size:15px;color:var(--muted);max-width:680px;}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-size:14px;color:var(--muted);}
+.links a{margin-right:18px;font-weight:600;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Black Hat Europe 2026 &middot; Arsenal</p>
+  <h1>MCP Binder<span class="dot">.</span></h1>
+  <p class="sub">If one of your engineers opens a malicious web page, can it reach an MCP server on their machine and call its tools? MCP Binder answers that.</p>
+  <p class="meta">Arsenal session by Avishai Gonen &amp; Yotam Perkal &middot; 10 December 2026, 10:00-11:20 &middot; Business Hall, Station 1 &middot; ExCeL London</p>
+  <p class="meta" style="margin-top:4px">Tracks: Exploitation and Ethical Hacking &middot; Vulnerability Assessment</p>
+
+  <h2>Why</h2>
+  <div class="card">
+    <p class="vdesc" style="margin-top:0">Our research into the MCP ecosystem found 40+ vulnerabilities across popular, widely installed MCP servers, and one pattern kept repeating: local servers that bind to localhost but don't validate Origin/Host headers, don't enforce loopback-only access and don't require authentication. That makes them reachable from any web page a developer opens, via DNS rebinding.</p>
+  </div>
+
+  <h2>How it works</h2>
+  <div class="card">
+    <ul>
+      <li><b>Scanner</b> - a Chrome extension that inventories browser-reachable MCP services on the local host and lists the tools each one exposes, using only read-oriented calls (<code>initialize</code>, <code>tools/list</code>).</li>
+      <li><b>DNS-rebind proof bridge</b> - safely shows whether a local MCP server would accept a cross-origin session from an attacker-controlled hostname, with machine-readable outcomes such as <code>rebind_confirmed</code>, <code>blocked_by_host_validation</code>, <code>blocked_by_lna</code> and <code>blocked_by_cors</code>.</li>
+      <li><b>Operator console and collector</b> - drives the captured session to confirm exactly which tools would have been callable, and exports evidence for the remediation ticket.</li>
+    </ul>
+    <p class="vdesc" style="margin-top:14px">Unlike generic DNS rebinding frameworks, MCP Binder is protocol-aware: it understands the MCP handshake, session semantics and both Streamable HTTP and SSE transports, so it can tell "rebound but the handshake was blocked" apart from "session hijacked and tools callable". Re-running the same probe verifies a fix.</p>
+    <p style="margin:16px 0 0"><a class="btn" href="https://github.com/plutosecurity/mcp_binder" target="_blank" rel="noopener">MCP Binder on GitHub</a></p>
+  </div>
+
+  <h2>Slides</h2>
+  <div class="card pending">
+    <p class="vtitle">Coming after the session</p>
+    <p class="vdesc">The slides will be posted here after Black Hat Europe.</p>
+  </div>
+
+  <h2>Demos</h2>
+  <div class="card pending">
+    <p class="vtitle">Demo videos</p>
+    <p class="vdesc">Recordings of the live demos will be added here.</p>
+  </div>
+
+  <h2>Related</h2>
+  <div class="card">
+    <ul>
+      <li><a href="/talks/bsidestlv-2026-mcp/">One Page to Rule Them All</a> - the BSidesTLV 2026 talk on the DNS rebinding research behind the tool.</li>
+      <li><a href="/vulnerabilities/">Vulnerability research</a> - the MCP advisories and CVEs.</li>
+    </ul>
+  </div>
+
+  <h2>Responsible use</h2>
+  <p class="disc">MCP Binder runs only against targets you own or are authorized to test. Every finding shown with it was reported to the vendor and fixed before publication.</p>
+
+  <footer>
+    <div class="links">
+      <a href="https://avishaigonen123.github.io">avishaigonen123.github.io</a>
+      <a href="https://www.linkedin.com/in/avishai-gonen-997148289">LinkedIn</a>
+    </div>
+    <p>&copy; Avishai Gonen</p>
+  </footer>
+</div>
+</body>
+</html>
