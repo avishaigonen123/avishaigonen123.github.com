@@ -11,7 +11,7 @@ cwe: [CWE-918, CWE-522]
 disclosed: "2026-08-18"
 year: 2026
 affected: "<= 1.0.0"
-patched: "fixed in pull request #5"
+patched: "1.0.1"
 credit: Avishai Gonen
 advisory: https://github.com/zilliztech/zilliz-mcp-server/pull/5
 tags: [ssrf, credential-disclosure, mcp]
