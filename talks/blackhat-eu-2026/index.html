@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MCP Binder - Black Hat Europe 2026 Arsenal - Avishai Gonen</title>
-<meta name="description" content="Materials from the MCP Binder Arsenal session at Black Hat Europe 2026 - a defender-first framework for testing local MCP servers against DNS rebinding. Slides, demos and code by Avishai Gonen and Yotam Perkal.">
+<meta name="description" content="Materials from the MCP Binder Arsenal session at Black Hat Europe 2026 - a defender-first framework for testing local MCP servers against DNS rebinding. Slides, demos and code by Avishai Gonen and Ehud Melzer.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 :root{--bg:#F3F2EE;--ink:#1C2024;--muted:#6B7178;--accent:#B0760F;--card:#FCFBF9;--line:#E2DED5;}
@@ -37,22 +37,16 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-si
   <p class="eyebrow">Black Hat Europe 2026 &middot; Arsenal</p>
   <h1>MCP Binder<span class="dot">.</span></h1>
   <p class="sub">If one of your engineers opens a malicious web page, can it reach an MCP server on their machine and call its tools? MCP Binder answers that.</p>
-  <p class="meta">Arsenal session by Avishai Gonen &amp; Yotam Perkal &middot; 10 December 2026, 10:00-11:20 &middot; Business Hall, Station 1 &middot; ExCeL London</p>
-  <p class="meta" style="margin-top:4px">Tracks: Exploitation and Ethical Hacking &middot; Vulnerability Assessment</p>
+  <p class="meta">Arsenal session by Avishai Gonen &amp; Ehud Melzer &middot; 10 December 2026, 10:00-11:20 &middot; Business Hall, Station 1 &middot; ExCeL London</p>
 
-  <h2>Why</h2>
-  <div class="card">
-    <p class="vdesc" style="margin-top:0">Our research into the MCP ecosystem found 40+ vulnerabilities across popular, widely installed MCP servers, and one pattern kept repeating: local servers that bind to localhost but don't validate Origin/Host headers, don't enforce loopback-only access and don't require authentication. That makes them reachable from any web page a developer opens, via DNS rebinding.</p>
-  </div>
 
-  <h2>How it works</h2>
+  <h2>The tool</h2>
   <div class="card">
     <ul>
       <li><b>Scanner</b> - a Chrome extension that inventories browser-reachable MCP services on the local host and lists the tools each one exposes, using only read-oriented calls (<code>initialize</code>, <code>tools/list</code>).</li>
       <li><b>DNS-rebind proof bridge</b> - safely shows whether a local MCP server would accept a cross-origin session from an attacker-controlled hostname, with machine-readable outcomes such as <code>rebind_confirmed</code>, <code>blocked_by_host_validation</code>, <code>blocked_by_lna</code> and <code>blocked_by_cors</code>.</li>
       <li><b>Operator console and collector</b> - drives the captured session to confirm exactly which tools would have been callable, and exports evidence for the remediation ticket.</li>
     </ul>
-    <p class="vdesc" style="margin-top:14px">Unlike generic DNS rebinding frameworks, MCP Binder is protocol-aware: it understands the MCP handshake, session semantics and both Streamable HTTP and SSE transports, so it can tell "rebound but the handshake was blocked" apart from "session hijacked and tools callable". Re-running the same probe verifies a fix.</p>
     <p style="margin:16px 0 0"><a class="btn" href="https://github.com/plutosecurity/mcp_binder" target="_blank" rel="noopener">MCP Binder on GitHub</a></p>
   </div>
 

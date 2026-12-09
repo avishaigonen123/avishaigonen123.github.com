@@ -14,7 +14,7 @@
   date: "2026-12-10"
   location: ExCeL London (Business Hall, Station 1)
   desc: >-
-    With Yotam Perkal. A defender-first, MCP-aware framework that answers one
+    With Ehud Melzer. A defender-first, MCP-aware framework that answers one
     question: can a malicious web page reach an MCP server on a developer's
     machine and call its tools? Scans local MCP servers, proves DNS rebinding
     safely and verifies the fix.
