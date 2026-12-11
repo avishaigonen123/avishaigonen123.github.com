@@ -27,6 +27,20 @@
   url: https://digitalwhisper.co.il/files/Zines/0xB1/DW177-2-GraphQLInjection.pdf
   link_text: Read the research (PDF)
 
+- title: "Wide Open: Hundreds of MCPs Exposing Root Shells, Production Data, and Citizen Records One Call Away"
+  venue: Pluto Security Research
+  issue: ""
+  date: "2026-09-24"
+  icon: bi-journal-code
+  kind: Blog
+  desc: >-
+    With Ehud Melzer. 147 internet-exposed MCP servers answered with no
+    authentication, including five that returned a root shell, SQL against
+    production data, and a municipal agent that looked up citizens by
+    social-insurance number.
+  url: https://pluto.security/blog/wide-open-hundreds-of-mcps-exposing-root-shells-production-data-and-citizen-records-one-call-away/
+  link_text: Read the writeup
+
 - title: "The Notebook Backdoor: jupyter-mcp-server Vulnerabilities"
   venue: Pluto Security Research
   issue: ""
