@@ -19,7 +19,7 @@
     machine and call its tools? Scans local MCP servers, proves DNS rebinding
     safely and verifies the fix.
   url: /talks/blackhat-eu-2026/
-  slides: ""
+  slides: /talks/blackhat-eu-2026/slides.pdf
   video: ""
 
 - event: BSidesTLV 2026

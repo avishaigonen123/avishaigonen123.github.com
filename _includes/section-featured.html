@@ -1,0 +1,37 @@
+{%- comment -%}
+  Featured project: MCP Binder. Sits right under the metrics strip so it is the
+  first piece of work a visitor sees.
+{%- endcomment -%}
+<section id="mcp-binder" class="section" aria-label="Featured: MCP Binder">
+  <div class="wrap">
+    <p class="section__label">./mcp_binder --featured</p>
+    <div class="card featured">
+      <div class="card__head">
+        <i class="bi bi-bullseye card__icon" aria-hidden="true"></i>
+        <h2 class="card__title featured__title">MCP Binder</h2>
+      </div>
+      <div class="card__stats">
+        <span>Black Hat Europe 2026 &middot; Arsenal</span>
+        <span>Open source</span>
+      </div>
+      <p class="card__body featured__body">
+        Find out which of your MCP servers a web page can take over, before an
+        attacker does. MCP Binder scans the MCP servers on your machine from a
+        Chrome extension, proves DNS rebinding against them safely, and gives a
+        clear verdict you can re-run to confirm the fix. Built from the research
+        behind 50+ MCP CVEs and advisories, with Ehud Melzer.
+      </p>
+      <div class="hero__actions featured__actions">
+        <a class="btn btn--primary" href="https://github.com/plutosecurity/mcp_binder" target="_blank" rel="noopener">
+          <i class="bi bi-github" aria-hidden="true"></i> Get MCP Binder
+        </a>
+        <a class="btn" href="{{ '/talks/blackhat-eu-2026/' | relative_url }}">
+          <i class="bi bi-easel" aria-hidden="true"></i> Black Hat talk &amp; demo
+        </a>
+        <a class="btn" href="{{ '/talks/blackhat-eu-2026/slides.pdf' | relative_url }}" target="_blank" rel="noopener">
+          <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Slides
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
